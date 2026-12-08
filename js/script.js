@@ -120,6 +120,24 @@ const PROJETOS = [
     ficha: [" 5m x 20m "],
   },
 
+        {
+    titulo: "Implantação de Pedra Podotática",
+    categoria: "Construções",
+    foto: "imagens/pedra-podotatica.jpeg",
+    descricao:
+      "Implantação de pedra podotatica conforme solicitação do novo plano diretor municipal da prefeitura. ABNT NBR 16537:2024",
+    ficha: ["Regulamentação ABNT NBR 16537:2024"],
+  },
+
+          {
+    titulo: "Implantação de Acesso para Cadeirantes",
+    categoria: "Construções",
+    foto: "imagens/acesso-cadeirante.jpeg",
+    descricao:
+      "Implantação de acessibilidade conforme solicitação do novo plano diretor municipal da prefeitura. ABNT NBR 16537:2024",
+    ficha: ["Regulamentação ABNT NBR 16537:2024"],
+  },
+
 ]
  /*{   
   titulo: "...",
