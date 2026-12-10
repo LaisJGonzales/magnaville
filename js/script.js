@@ -132,7 +132,7 @@ const PROJETOS = [
           {
     titulo: "Implantação de Acesso para Cadeirantes",
     categoria: "Construções",
-    foto: "imagens/acesso-cadeirante.jpeg",
+    foto: "imagens/AcessoCadeirante.jpeg",
     descricao:
       "Implantação de acessibilidade conforme solicitação do novo plano diretor municipal da prefeitura. ABNT NBR 9050:2020",
     ficha: ["Regulamentação ABNT NBR 9050:2020"],
